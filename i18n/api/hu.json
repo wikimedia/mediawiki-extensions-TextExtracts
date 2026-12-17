@@ -1,16 +1,24 @@
 {
 	"@metadata": {
 		"authors": [
-			"Tacsipacsi"
+			"Tacsipacsi",
+			"Dj"
 		]
 	},
+	"apihelp-query+extracts-summary": "Visszaadja a megadott lapok kivonatait egyszerű szöveges vagy korlátozott HTML-formátumban.",
 	"apihelp-query+extracts-param-chars": "A visszaadandó karakterek száma. A tényleges visszaadott szöveg lehet valamivel hosszabb.",
 	"apihelp-query+extracts-param-sentences": "A visszaadandó mondatok száma.",
 	"apihelp-query+extracts-param-limit": "A visszaadandó kivonatok száma. (Több kivonat csak akkor adható vissza, ha az <var>exintro</var> meg van adva.)",
 	"apihelp-query+extracts-param-intro": "Csak az első szakasz előtti tartalom visszaadása.",
 	"apihelp-query+extracts-param-plaintext": "A kivonatok visszaadása egyszerű szövegként korlátozott HTML helyett.",
-	"apihelp-query+extracts-param-sectionformat": "A szakaszcímek formázása egyszerű szöveges módban:\n;plain: Nincs formázás.\n;wiki: Wikiszöveg-formázás (== így ==).\n;raw: Ezen modul belső reprezentációja (a szakaszcímek előtagja &lt;ASCII 1&gt;&lt;ASCII 2&gt;&lt;szakaszszint&gt;&lt;ASCII 2&gt;&lt;ASCII 1&gt;).",
+	"apihelp-query+extracts-param-sectionformat": "A szakaszcímek formázása egyszerű szöveges módban:",
+	"apihelp-query+extracts-paramvalue-sectionformat-plain": "Nincs formázás.",
+	"apihelp-query+extracts-paramvalue-sectionformat-wiki": "Wikitext stílusú formázás (== így ==).",
+	"apihelp-query+extracts-paramvalue-sectionformat-raw": "A modul belső ábrázolásmódja (a szakaszcímek előtagja: &lt;ASCII 1&gt;&lt;ASCII 2&gt;&lt;szakaszszint&gt;&lt;ASCII 2&gt;&lt;ASCII 1&gt;).",
 	"apihelp-query+extracts-example-1": "Egy 175 karakteres kivonat lekérése",
 	"apiwarn-textextracts-limit": "<var>exlimit</var> túl nagy teljes szócikk kivonatához, csökkentve $1 darabra.",
-	"apiwarn-textextracts-unsupportedmodel": "$1 tartalommodellje $2, ami nem támogatott; üres kivonat visszaadva."
+	"apiwarn-textextracts-unsupportedmodel": "$1 tartalommodellje $2, ami nem támogatott; üres kivonat visszaadva.",
+	"apiwarn-textextracts-title-in-file-namespace": "A Fájl névtérben lévő lapcímhez kértek kivonatot, de a modul nem adott vissza kivonatot.",
+	"apiwarn-textextracts-sentences-and-html": "A <var>$1sentences</var> paraméter használata HTML-módban váratlan eredményekhez vezethet.",
+	"apiwarn-textextracts-malformed-html": "A HTML-kód hibás lehet, a nyitó- és zárócímkék nem feltétlenül vannak párban, és a szövegközi képek is hiányozhatnak. Csak saját felelősségedre használd! Az ismert problémák listáját itt találod: https://www.mediawiki.org/wiki/Special:MyLanguage/Extension:TextExtracts#Caveats."
 }

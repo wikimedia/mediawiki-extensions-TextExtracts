@@ -1,0 +1,23 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"apihelp-query+extracts-summary": "ݙتے گئے صفحیاں دے سادہ متن یا محدود HTML اقتباس واپس کریندے۔",
+	"apihelp-query+extracts-param-chars": "کتنے حروف واپس کرݨے ہن۔ اصل واپس کیتا گیا متن کجھ لمبا تھی سڳدے۔",
+	"apihelp-query+extracts-param-sentences": "کتنے جملے واپس کرݨے ہن۔",
+	"apihelp-query+extracts-param-limit": "کتنے اقتباس واپس کرݨے ہن۔ (کئی اقتباس صرف او ویلے واپس تھی سڳدن جݙاں exintro سچ مقرر ہووے۔)",
+	"apihelp-query+extracts-param-intro": "صرف پہلے سیکشن توں پہلے آلا مواد واپس کرو۔",
+	"apihelp-query+extracts-param-plaintext": "محدود HTML دی بجائے اقتباس سادہ متن دے طور تے واپس کرو۔",
+	"apihelp-query+extracts-param-sectionformat": "سادہ متن موڈ وچ سیکشن کیویں فارمیٹ کرݨے ہن:",
+	"apihelp-query+extracts-paramvalue-sectionformat-plain": "کوئی فارمیٹنگ کائنی۔",
+	"apihelp-query+extracts-paramvalue-sectionformat-wiki": "وکی متن انداز فارمیٹنگ (== ایں طرح ==)۔",
+	"apihelp-query+extracts-paramvalue-sectionformat-raw": "ایں ماڈیول دی اندرونی نمائندگی (سیکشن عنواناں توں پہلے &lt;ASCII 1&gt;&lt;ASCII 2&gt;&lt;ASCII 3&gt; اتے بعد وچ &lt;ASCII 4&gt;&lt;ASCII 5&gt;)۔",
+	"apihelp-query+extracts-example-1": "175-حرف اقتباس گھنو",
+	"apiwarn-textextracts-limit": "<var>exlimit</var> پورے مضمون اقتباس درخواست کیتے ٻہوں وݙا ہئی، $1 تک گھٹا ݙتا گیا۔",
+	"apiwarn-textextracts-unsupportedmodel": "$1 دا مواد ماڈل $2 ہے، جیہڑا حمایت یافتہ کائنی؛ خالی اقتباس واپس کیتا ویندا پئے۔",
+	"apiwarn-textextracts-title-in-file-namespace": "فائل ناں دی جاہ وچ عنوان کیتے اقتباس منگیا گیا، کوئی واپس کائنی کیتا گیا۔",
+	"apiwarn-textextracts-sentences-and-html": "<var>$1sentences</var> پیرامیٹر HTML موڈ وچ ورتݨ تے غیر متوقع نتیجے ݙے سڳدے۔",
+	"apiwarn-textextracts-malformed-html": "HTML غلط بݨیا ہویا اتے/یا غیر متوازن تھی سڳدا ہے اتے ان لائن تصویراں چھوڑ سڳدا ہے۔ اپݨے خطرے تے ورتو۔ ڄاتے گئے مسائل وچ HTML سٹرکچر عناصر (&lt;table&gt;، &lt;div&gt;، وغیرہ) شامل ہن، جنہاں وچ کجھ کُوں حذف کر ݙتا ویندا ہے اتے کجھ دیاں قسماں گم تھی سڳدیاں ہن۔ صرف مکمل متن نال کم کریندا ہے۔"
+}
